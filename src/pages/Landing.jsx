@@ -80,10 +80,10 @@ const Landing = () => {
   ]
 
   const stats = [
-    { number: "1,000+", label: "Proyectos Creados" },
-    { number: "500+", label: "Desarrolladores" },
-    { number: "50+", label: "Tecnologías" },
-    { number: "24/7", label: "Soporte" },
+    { number: "React", label: "Interfaz" },
+    { number: "Firebase", label: "Cuentas y datos" },
+    { number: "Tailwind", label: "Diseño adaptable" },
+    { number: "Vite", label: "Compilación" },
   ]
 
   const renderMoonIcon = () => (

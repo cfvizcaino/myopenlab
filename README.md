@@ -1,61 +1,50 @@
-# Mi OpenLab – Portal Funcional Base 🚀
-
 <div align="center">
 
-[![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://reactjs.org/)
-[![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+# Mi OpenLab
+
+**Portal para publicar, organizar y descubrir proyectos de desarrollo.**
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-Auth_y_Firestore-DD2C00?logo=firebase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
+
+<img src="./docs/portada.png" alt="Página de inicio de Mi OpenLab" width="850">
 
 </div>
 
-<br>
+## Qué se puede hacer
 
-## 🧾 Descripción del Proyecto
+- **Explorar** el catálogo público de proyectos sin iniciar sesión.
+- **Gestionar** proyectos propios: crearlos, editarlos y eliminarlos.
+- **Interactuar** con otros desarrolladores desde el feed y la página de cada proyecto.
+- **Adaptar la interfaz** con modo oscuro, alto contraste, tamaño de letra y atajos de teclado.
 
-**Mi OpenLab** es una aplicación web desarrollada con React JS, pensada como un portal donde los usuarios pueden **registrarse, iniciar sesión y gestionar sus proyectos personales** de manera segura y ordenada.
+## Ejecutar
 
-Este portal se divide en dos partes:
+Necesitas Node.js 20 o superior y un proyecto de [Firebase](https://console.firebase.google.com/) con Authentication (correo y contraseña) y Firestore activos.
 
-- **Privada**: accesible solo para usuarios autenticados, donde pueden crear, ver, editar y eliminar sus propios proyectos.
-- **Pública**: donde cualquier visitante puede explorar los proyectos publicados por otros usuarios.
+```bash
+git clone https://github.com/cfvizcaino/myopenlab.git
+cd myopenlab
+npm ci
+cp .env.example .env   # completa los datos de tu proyecto de Firebase
+npm run dev
+```
 
-Esta primera fase sienta las bases funcionales, visuales y de seguridad del sistema. Incluye validaciones, protección de rutas y un diseño responsivo con soporte para **modo oscuro**.
+La configuración web de Firebase queda visible en el navegador. Protege los datos con reglas de seguridad de Firestore.
 
-<br>
+## Estructura
 
-## 🛠️ Tecnologías Utilizadas
-<div align="center">
+```text
+src/
+├── pages/        # Inicio, catálogo, feed, panel y perfil
+├── components/   # Tarjetas, formularios y ventanas
+├── context/      # Sesión, tema y accesibilidad
+├── hooks/        # Autenticación y atajos de teclado
+└── utils/        # Conexión con Firebase
+```
 
-| Herramienta              | Descripción                                                   |
-|--------------------------|---------------------------------------------------------------|
-| **React JS**             | Librería principal para construir la interfaz de usuario      |
-| **Firebase Authentication** | Autenticación de usuarios mediante correo y contraseña      |
-| **Firebase Firestore**   | Base de datos en tiempo real para almacenar los proyectos     |
-| **Tailwind CSS**         | Framework CSS para diseño visual limpio y moderno             |
-| **React Router DOM**     | Navegación entre páginas y protección de rutas privadas        |
-</div>
+## Equipo
 
-<br>
-
-## ⚙️ Instrucciones de Instalación y Despliegue Local
-
-### 1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/cfvizcaino/myopenlab.git
-   ```
-
-### 2. Navega hasta el directorio del proyecto:
-   ```bash
-   cd myopenlab
-   ```
-
-### 3. Instala las dependencias necesarias:
-   ```bash
-   npm install
-   ```
-
-### 4. Ejecuta el servidor de desarrollo
-   ```bash
-   npm run dev
-   ```
+Proyecto académico de Cristian Vizcaíno, Zharick Oviedo y Germán Centanaro (2025).
